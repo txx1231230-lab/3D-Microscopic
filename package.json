@@ -1,0 +1,24 @@
+{
+  "name": "pond-drop-microcosm",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5178",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 5179",
+    "typecheck": "tsc --noEmit",
+    "verify": "node tools/verify.mjs",
+    "shot": "node tools/shot.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/instrument-sans": "^5.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "puppeteer-core": "^26.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  }
+}
